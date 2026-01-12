@@ -2,7 +2,7 @@ package krpc.rpc.web;
 
 import krpc.rpc.util.Md5;
 
-import javax.activation.MimetypesFileTypeMap;
+import jakarta.activation.MimetypesFileTypeMap;
 import java.io.File;
 import java.io.InputStream;
 import java.net.URLDecoder;
